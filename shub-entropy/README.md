@@ -1,7 +1,5 @@
 # Papers
 
-Research manuscripts by Chao Lin in smooth dynamics.
-
 ## Low-Dimensional Counterexamples to the Shub Entropy Conjecture
 
 **Chao Lin** · Working draft · [PDF](Low-Dimensional%20Counterexamples%20to%20the%20Shub%20Entropy%20Conjecture.pdf) · [LaTeX source](Low-Dimensional%20Counterexamples%20to%20the%20Shub%20Entropy%20Conjecture.tex)
